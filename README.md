@@ -1,3 +1,5 @@
+<p align="center"><img src="assets/banner.png" alt="Patrol Officer Cassius" width="100%"></p>
+
 # Patrol Officer Cassius
 
 Check before you trust.
@@ -13,7 +15,7 @@ short security report and a score out of 100.
 Copy and send this instruction to your agent:
 
 ```text
-Install the Patrol Officer Cassius skill from https://github.com/ArthurTheodoor/patrol-officer-cassius and use it whenever I say: check <link> with Cassius.
+Install the Patrol Officer Cassius skill from https://github.com/THD00R/patrol-officer-cassius and use it whenever I say: check <link> with Cassius.
 ```
 
 Once installed, your agent runs the deterministic check and writes the two

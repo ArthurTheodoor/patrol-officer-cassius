@@ -6,11 +6,11 @@
   "license": "MIT",
   "repository": {
     "type": "git",
-    "url": "git+https://github.com/ArthurTheodoor/patrol-officer-cassius.git"
+    "url": "git+https://github.com/THD00R/patrol-officer-cassius.git"
   },
-  "homepage": "https://github.com/ArthurTheodoor/patrol-officer-cassius",
+  "homepage": "https://github.com/THD00R/patrol-officer-cassius",
   "bugs": {
-    "url": "https://github.com/ArthurTheodoor/patrol-officer-cassius/issues"
+    "url": "https://github.com/THD00R/patrol-officer-cassius/issues"
   },
   "keywords": [
     "ai",

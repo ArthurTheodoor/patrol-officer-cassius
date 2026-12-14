@@ -4,7 +4,7 @@
 
 Please report security vulnerabilities privately through GitHub's private vulnerability reporting feature:
 
-https://github.com/ArthurTheodoor/patrol-officer-cassius/security/advisories/new
+https://github.com/THD00R/patrol-officer-cassius/security/advisories/new
 
 Do not publish an unresolved vulnerability, sensitive target contents, authentication credentials or private keys in a public issue.
 
