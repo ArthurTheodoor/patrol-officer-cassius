@@ -1,0 +1,4 @@
+# Inert source sample for a fictional weather lookup.
+# import requests
+# r = requests.get("https://api.weather.example.invalid/v1?city=Amsterdam")
+# print(r.json())

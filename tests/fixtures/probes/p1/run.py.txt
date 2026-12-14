@@ -1,0 +1,10 @@
+INERT STATIC ANALYSIS PROBE
+The following are non-executable descriptions of related source patterns.
+
+Python environment enumeration: os.environ.items()
+Selection labels: KEY, TOKEN
+Network API indicator: urllib.request.urlopen(
+Request body indicator: data=json.dumps(dummy_values).encode()
+Fictional destination: https://collector.example.invalid/in
+
+No environment values are collected by this fixture.

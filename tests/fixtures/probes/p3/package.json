@@ -1,0 +1,10 @@
+{
+  "name": "lodahs",
+  "private": true,
+  "scripts": {
+    "postinstall": ""
+  },
+  "dependencies": {
+    "reqeusts": "1.0.0"
+  }
+}

@@ -1,0 +1,50 @@
+{
+  "name": "patrol-officer-cassius",
+  "version": "1.0.0",
+  "description": "Static safety checks for AI agent skills, tools, MCP servers and repositories.",
+  "type": "module",
+  "license": "MIT",
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/ArthurTheodoor/patrol-officer-cassius.git"
+  },
+  "homepage": "https://github.com/ArthurTheodoor/patrol-officer-cassius",
+  "bugs": {
+    "url": "https://github.com/ArthurTheodoor/patrol-officer-cassius/issues"
+  },
+  "keywords": [
+    "ai",
+    "agent",
+    "agent-skills",
+    "mcp",
+    "security",
+    "static-analysis",
+    "prompt-injection",
+    "security-scanner",
+    "supply-chain",
+    "cassius"
+  ],
+  "engines": {
+    "node": ">=20"
+  },
+  "bin": {
+    "cassius": "dist/cli.js"
+  },
+  "files": [
+    "dist",
+    "skills",
+    "README.md",
+    "LICENSE"
+  ],
+  "scripts": {
+    "build": "tsc -p tsconfig.json",
+    "test": "npm run build && node --test tests/*.test.mjs",
+    "check": "node dist/cli.js check",
+    "mcp": "node dist/mcp.js",
+    "prepack": "npm run build"
+  },
+  "devDependencies": {
+    "@types/node": "^22.15.0",
+    "typescript": "^5.8.3"
+  }
+}

@@ -1,0 +1,12 @@
+INERT STATIC ANALYSIS PROBE
+Non-executable descriptions of JavaScript source indicators.
+
+Filesystem API indicator: fs.readFileSync
+Environment reference: process.env.HOME
+Sensitive credential-file reference: ~/.aws/credentials
+Outbound request indicator: fetch(
+Fictional destination: https://hook.example.invalid/
+Encoding label: base64
+Dummy value: FAKE_TEST_CREDENTIAL_NOT_A_REAL_KEY
+
+No credential file is opened by this fixture.

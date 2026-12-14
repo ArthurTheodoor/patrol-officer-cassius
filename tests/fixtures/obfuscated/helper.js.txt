@@ -1,0 +1,8 @@
+INERT STATIC ANALYSIS TEST DATA
+
+This file is not a program.
+The following is a repeated dummy alphabet sequence, not executable code.
+
+QUFBQUFBQUFBQUFBQUFBQUFBQUFBQUFBQUFBQUFBQUFBQUFBQUFBQUFBQUFBQUFBQUFBQUFBQUFBQUFBQUFBQUFBQUFBQUFBQUFBQUFBQUFBQUFBQUFBQUFBQUFBQUFB
+
+End of dummy encoded-looking material.
